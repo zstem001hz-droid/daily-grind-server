@@ -9,6 +9,7 @@ A Node.js/Express server built for a local coffee shop, developed as part of the
 - **Runtime:** Node.js
 - **Framework:** Express.js
 - **Dev Tools:** Nodemon
+- **HTTP Client:** Axios
 
 ---
 
@@ -59,10 +60,11 @@ daily-grind-server/
 
 ## Routes
 
-| Method | Path       | Response              |
-| :----- | :--------- | :-------------------- |
-| GET    | `/`        | Serves `index.html`   |
-| GET    | `/contact` | Serves `contact.html` |
+| Method | Path            | Response                  |
+| :----- | :---------------| :------------------------ |
+| GET    | `/`             | Serves `index.html`       |
+| GET    | `/contact`      | Serves `contact.html`     |
+| GET    | `/api/fun-fact` | Returns a random fun fact |
 
 ---
 
